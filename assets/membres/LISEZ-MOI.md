@@ -6,9 +6,9 @@ Pour changer l'ordre ou un nom de fichier : modifier `js/membres.js`.
 
 | Entreprise | Nom du fichier | Présent |
 |---|---|---|
-| Groupe Ndoye Africa Holding | `gnah.png` | à ajouter |
+| Groupe Ndoye Africa Holding | `gnah.webp` | oui |
 | LTC Advisory | `ltc-advisory.jpg` | oui |
-| Terratransport & Industrie Mobile | `terratransport.png` | à ajouter |
+| Terratransport & Industrie Mobile | `terratransport.jpg` | oui |
 | Citrine Holding | `citrine-holding.jpg` | oui |
 | Sobus Group | `sobus-group.jpg` | oui |
 | 18 Safar Industrie | `18-safar-industrie.jpg` | oui |
@@ -20,10 +20,10 @@ Pour changer l'ordre ou un nom de fichier : modifier `js/membres.js`.
 | Intracon Corporation | `intracon-corporation.jpg` | oui |
 | W2B — We Business Billion | `w2b.jpg` | oui |
 | ACIMMO Group | `acimmo-group.jpg` | oui |
-| AzaRatti | `azaratti.png` | à ajouter |
+| AzaRatti | `azaratti.png` | oui |
 | AzaRatti 1 of 1 | `azaratti-1-of-1.png` | oui |
 | PanDor | `pandor.jpg` | oui |
-| Le Métalbois | `metalbois.png` | à ajouter |
+| Le Métalbois | `metalbois.jpg` | oui |
 | AQUILON SARL | `aquilon.jpg` | oui |
 | BATICOM | `baticom.jpg` | oui |
 | Guelawar BTP | `guelawar-btp.png` | à ajouter |

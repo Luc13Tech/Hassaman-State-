@@ -2,7 +2,7 @@
    Hassaman State — Service worker
    Augmenter CACHE_VERSION à chaque nouvelle livraison.
    ========================================================= */
-const CACHE_VERSION = "v4";
+const CACHE_VERSION = "v5";
 const CACHE_NAME = "hassaman-state-" + CACHE_VERSION;
 
 const CORE_FILES = [

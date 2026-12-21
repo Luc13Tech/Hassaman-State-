@@ -8,9 +8,9 @@
      à sa place automatiquement.
    ========================================================= */
 window.HS_MEMBRES = [
-  { nom: "Groupe Ndoye Africa Holding", logo: "gnah.png" },
+  { nom: "Groupe Ndoye Africa Holding", logo: "gnah.webp" },
   { nom: "LTC Advisory", logo: "ltc-advisory.jpg" },
-  { nom: "Terratransport & Industrie Mobile", logo: "terratransport.png" },
+  { nom: "Terratransport & Industrie Mobile", logo: "terratransport.jpg" },
   { nom: "Citrine Holding", logo: "citrine-holding.jpg" },
   { nom: "Sobus Group", logo: "sobus-group.jpg" },
   { nom: "18 Safar Industrie", logo: "18-safar-industrie.jpg" },
@@ -25,7 +25,7 @@ window.HS_MEMBRES = [
   { nom: "AzaRatti", logo: "azaratti.png" },
   { nom: "AzaRatti 1 of 1", logo: "azaratti-1-of-1.png" },
   { nom: "PanDor", logo: "pandor.jpg" },
-  { nom: "Le Métalbois", logo: "metalbois.png" },
+  { nom: "Le Métalbois", logo: "metalbois.jpg" },
   { nom: "AQUILON SARL", logo: "aquilon.jpg" },
   { nom: "BATICOM", logo: "baticom.jpg" },
   { nom: "Guelawar BTP", logo: "guelawar-btp.png" },
