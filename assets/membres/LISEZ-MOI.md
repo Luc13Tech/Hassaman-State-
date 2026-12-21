@@ -24,8 +24,8 @@ Pour changer l'ordre ou un nom de fichier : modifier `js/membres.js`.
 | AzaRatti 1 of 1 | `azaratti-1-of-1.png` | oui |
 | PanDor | `pandor.jpg` | oui |
 | Le Métalbois | `metalbois.png` | à ajouter |
-| AQUILON SARL | `aquilon.png` | à ajouter |
-| BATICOM | `baticom.png` | à ajouter |
+| AQUILON SARL | `aquilon.jpg` | oui |
+| BATICOM | `baticom.jpg` | oui |
 | Guelawar BTP | `guelawar-btp.png` | à ajouter |
 | KERYX | `keryx.png` | oui |
 

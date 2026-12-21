@@ -26,8 +26,8 @@ window.HS_MEMBRES = [
   { nom: "AzaRatti 1 of 1", logo: "azaratti-1-of-1.png" },
   { nom: "PanDor", logo: "pandor.jpg" },
   { nom: "Le Métalbois", logo: "metalbois.png" },
-  { nom: "AQUILON SARL", logo: "aquilon.png" },
-  { nom: "BATICOM", logo: "baticom.png" },
+  { nom: "AQUILON SARL", logo: "aquilon.jpg" },
+  { nom: "BATICOM", logo: "baticom.jpg" },
   { nom: "Guelawar BTP", logo: "guelawar-btp.png" },
   { nom: "KERYX", logo: "keryx.png" }
 ];
