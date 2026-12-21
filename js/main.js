@@ -130,7 +130,6 @@
     img.src = "./assets/membres/" + member.logo;
     img.alt = I18N[currentLang].memberLogoAlt + member.nom;
     img.setAttribute("data-name", member.nom);
-    img.loading = "lazy";
     img.decoding = "async";
     img.addEventListener("error", function () {
       item.classList.add("is-fallback");
