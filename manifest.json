@@ -1,0 +1,20 @@
+{
+  "name": "Hassaman State",
+  "short_name": "Hassaman State",
+  "description": "Hassaman State — consortium du club d'affaires Le Diadème. Site bientôt disponible.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07070a",
+  "theme_color": "#07070a",
+  "icons": [
+    {
+      "src": "./assets/logo-hassaman.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
