@@ -28,6 +28,7 @@ window.HS_MEMBRES = [
   { nom: "Le Métalbois", logo: "metalbois.jpg" },
   { nom: "AQUILON SARL", logo: "aquilon.jpg" },
   { nom: "BATICOM", logo: "baticom.jpg" },
-  { nom: "Guelawar BTP", logo: "guelawar-btp.png" },
   { nom: "KERYX", logo: "keryx.png" }
+  // Masqué en attendant son logo — pour le réafficher, remettre la ligne ci-dessous dans la liste :
+  // { nom: "Guelawar BTP", logo: "guelawar-btp.png" },
 ];

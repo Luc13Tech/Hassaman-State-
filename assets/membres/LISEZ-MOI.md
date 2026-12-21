@@ -26,7 +26,7 @@ Pour changer l'ordre ou un nom de fichier : modifier `js/membres.js`.
 | Le Métalbois | `metalbois.jpg` | oui |
 | AQUILON SARL | `aquilon.jpg` | oui |
 | BATICOM | `baticom.jpg` | oui |
-| Guelawar BTP | `guelawar-btp.png` | à ajouter |
+| Guelawar BTP | `guelawar-btp.png` | masqué en attendant le logo |
 | KERYX | `keryx.png` | oui |
 
 Logo principal : `assets/logo-hassaman.png`.
